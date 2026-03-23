@@ -140,20 +140,6 @@ Blue teams should monitor for:
 - Scheduled scripted inputs in `inputs.conf`
 - Splunk service launching child processes such as `cmd.exe` or `powershell.exe`
 
-## Suggested Repository Layout
-
-For a polished GitHub project, this repository can be extended with:
-
-```text
-Splunk-PoC/
-├── README.md
-├── docs/
-│   └── finding-report.md
-├── evidence/
-│   └── screenshots-redacted/
-└── remediation/
-    └── hardening-checklist.md
-```
 
 ## Professional Notes
 
